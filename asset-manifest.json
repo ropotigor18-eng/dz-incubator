@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/dz-incubator/static/css/main.e320691f.css",
+    "main.js": "/dz-incubator/static/js/main.c0402f57.js",
+    "static/js/787.177e23c2.chunk.js": "/dz-incubator/static/js/787.177e23c2.chunk.js",
+    "index.html": "/dz-incubator/index.html",
+    "main.e320691f.css.map": "/dz-incubator/static/css/main.e320691f.css.map",
+    "main.c0402f57.js.map": "/dz-incubator/static/js/main.c0402f57.js.map",
+    "787.177e23c2.chunk.js.map": "/dz-incubator/static/js/787.177e23c2.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e320691f.css",
+    "static/js/main.c0402f57.js"
+  ]
+}
